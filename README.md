@@ -121,7 +121,7 @@ The extension uses browser permissions to access websites and apply your autopla
 - **Version:** 1.2.0
 - **Platform:** Chromium-based browsers
 - **Manifest:** Version 3
-- **License:** To be specified by the repository owner.
+- **License:** MIT License.
 
 ## 💜 Support the Project
 
