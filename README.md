@@ -1,4 +1,4 @@
-# Universal StreamPilot
+# 🚀 Universal StreamPilot
 
 ![Universal StreamPilot Banner](assets/streampilot-banner.png)
 
